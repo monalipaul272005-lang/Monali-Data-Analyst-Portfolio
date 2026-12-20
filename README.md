@@ -24,7 +24,7 @@ I'm pursuing BCA from MAKAUT University and developing my skills in Data Analyti
 - Generated business insights and recommendations.
 
 **Project Files:**
-- retail_sales_dashboard.pbix
+- Retail_sales_Dashboard.pbix.pbix
 - retail_sales_dashboard_screenshot.png
 
 ### 🎯 Career Objective
