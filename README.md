@@ -16,6 +16,7 @@ I'm pursuing BCA from MAKAUT University and developing my skills in Data Analyti
 - SQL Business Analysis
 - Power BI Dashboards
 - Python Data Analysis
+- - [View Excel Retail Sales Analysis Project](./Excel-Projects/Retail_Sales_Analysis.xlsx)
 - ### 📊 Retail Sales Analysis – Power BI
 
 - Created an interactive Power BI dashboard to analyze retail sales performance.
