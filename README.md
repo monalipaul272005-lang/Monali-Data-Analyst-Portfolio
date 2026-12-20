@@ -16,6 +16,16 @@ I'm pursuing BCA from MAKAUT University and developing my skills in Data Analyti
 - SQL Business Analysis
 - Power BI Dashboards
 - Python Data Analysis
+- ### 📊 Retail Sales Analysis – Power BI
+
+- Created an interactive Power BI dashboard to analyze retail sales performance.
+- Visualized key business metrics such as Total Sales, Total Profit, and Profit Margin.
+- Analyzed sales performance by city and product.
+- Generated business insights and recommendations.
+
+**Project Files:**
+- [Power BI Dashboard](Retail_Sales_PowerBI/retail_sales_dashboard.pbix)
+- [Dashboard Screenshot](Retail_Sales_PowerBI/retail_sales_dashboard_screenshot.png)
 
 ### 🎯 Career Objective
 To become a skilled Data Analyst and transform raw data into meaningful business insights.
