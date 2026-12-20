@@ -24,8 +24,8 @@ I'm pursuing BCA from MAKAUT University and developing my skills in Data Analyti
 - Generated business insights and recommendations.
 
 **Project Files:**
-- [Power BI Dashboard](Retail_Sales_PowerBI/retail_sales_dashboard.pbix)
-- [Dashboard Screenshot](Retail_Sales_PowerBI/retail_sales_dashboard_screenshot.png)
+- retail_sales_dashboard.pbix
+- retail_sales_dashboard_screenshot.png
 
 ### 🎯 Career Objective
 To become a skilled Data Analyst and transform raw data into meaningful business insights.
