@@ -27,6 +27,19 @@ I'm pursuing BCA from MAKAUT University and developing my skills in Data Analyti
 **Project Files:**
 - [View Power BI Dashboard](./Retail_Sales_Dashboard.pbix.pbix)
 - [View Dashboard Screenshot](./retail_sales_dashboard_screenshot.png)
+  
+  ### 📊 Retail Sales Analysis – SQL
+
+- Performed data analysis using MySQL.
+- Analyzed total sales, profit, cost, and profit margin.
+- Performed city-wise and product-wise sales analysis.
+- Used SQL Joins, CTEs, Subqueries, and CASE statements.
+- Applied Window Functions such as ROW_NUMBER(), RANK(), DENSE_RANK(), LAG(), and LEAD().
+- Analyzed monthly, quarterly, and yearly sales performance.
+- Performed data quality checks for missing values, duplicate records, and invalid dates.
+
+**Project Files:**
+- [View SQL Analysis Queries](./Retail_Sales_Analysis.sql)
 
 ### 🎯 Career Objective
 To become a skilled Data Analyst and transform raw data into meaningful business insights.
